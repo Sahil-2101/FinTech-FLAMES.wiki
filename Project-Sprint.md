@@ -8,16 +8,16 @@
 * Inquiry with the client on project specs → Personalisations and Features
 
 ### Week 4 - Week 6
-Finishing the wiki’s foundation
-Begin coding on the project
-Frontend
-Basic framework w/ working buttons
-Have a rough idea on how the website will look like
-Backend
-Basic logic and functionality
-Decide on database/ rough idea about the database
-Potentially think of future stretch goals
-Get client’s feedback on the current progress
+* Finishing the wiki’s foundation
+* Begin coding on the project
+     1. Frontend
+         1. Basic framework w/ working buttons
+         2. Have a rough idea on how the website will look like
+     2. Backend
+         1. Basic logic and functionality
+         2. Decide on database/ rough idea about the database
+* Potentially think of future stretch goals
+* **Get client’s feedback on the current progress**
 
 ### Week 7 - Week 9
 Finalizing the base website code and logic → basic banking simulation w/o stretch goals
