@@ -16,8 +16,8 @@ The primary goal of this project is to create an educational banking platform th
 ### Week 1 - Week 3
 Understanding the language and framework
 * Establishing the project repository
-      -Project Wiki
-      -Team Introduction
-      -Set-up goals and timeline (scope of the website)
+      * Project Wiki
+      * Team Introduction
+      * Set-up goals and timeline (scope of the website)
 * Inquiry with the client on project specs → Personalisations and Features
 
