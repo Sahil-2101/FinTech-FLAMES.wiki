@@ -20,14 +20,14 @@
 * **Get client’s feedback on the current progress**
 
 ### Week 7 - Week 9
-Finalizing the base website code and logic → basic banking simulation w/o stretch goals
-Start looking into stretch goals
+* Finalizing the base website code and logic → basic banking simulation w/o stretch goals
+* Start looking into stretch goals
 
 ### Mid Sem Break
-Troubleshooting and Bug Fixing
+* Troubleshooting and Bug Fixing
 
 ### Week 10 - Week 12
-Prep for presentation
-Finish the wiki
-Quality Checker checks quality → the quality gets checked → by checking quality
-Testing (Not sure how to do it, need to research more)
+* Prep for presentation
+* Finish the wiki
+* Quality Checker checks quality → the quality gets checked → by checking quality
+* Testing (Not sure how to do it, need to research more)
