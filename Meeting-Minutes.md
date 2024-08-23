@@ -1,8 +1,8 @@
 # 02/08/2024
 ## Main Focus:
-### Delegate Roles
-### Setting up of tools
-### Brainstorming of question to ask the client about specifications
+- Delegate Roles
+- Setting up of tools
+- Brainstorming of question to ask the client about specifications
 ## Attendance:
 - Andre
 - Fischer
