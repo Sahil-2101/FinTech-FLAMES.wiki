@@ -1,10 +1,10 @@
 ## Project Sprint
 ### Week 1 - Week 3
-Understanding the language and framework
+* Understanding the language and framework
 * Establishing the project repository
-1. Project Wiki
-2. Team Introduction
-3. Set-up goals and timeline (scope of the website)
+* * * 1. Project Wiki
+* * * 2. Team Introduction
+* * * 3. Set-up goals and timeline (scope of the website)
 * Inquiry with the client on project specs → Personalisations and Features
 
 ### Week 4 - Week 6
