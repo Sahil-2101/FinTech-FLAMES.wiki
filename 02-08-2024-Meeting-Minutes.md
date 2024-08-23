@@ -1,4 +1,3 @@
-# 02/08/2024
 ## Main Focus:
 - Delegate Roles
 - Setting up of tools
