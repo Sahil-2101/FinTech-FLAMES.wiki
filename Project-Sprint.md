@@ -2,9 +2,9 @@
 ### Week 1 - Week 3
 Understanding the language and framework
 * Establishing the project repository
-      * Project Wiki
-      * Team Introduction
-      * Set-up goals and timeline (scope of the website)
+      > Project Wiki
+      > Team Introduction
+      >  Set-up goals and timeline (scope of the website)
 * Inquiry with the client on project specs → Personalisations and Features
 
 ### Week 4 - Week 6
