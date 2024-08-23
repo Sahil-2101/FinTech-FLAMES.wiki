@@ -11,3 +11,5 @@ The primary goal of this project is to create an educational banking platform th
 * **Bill Payments:** Allow users to schedule payments, with alerts for upcoming due dates.
 * **Admin functions:** The admins can manage transactions and perform other administrative tasks.
 * **Additional features:** PDF statements, transaction search, recurring payments, and a chatbot (maybe) for common queries.
+
+## Project Sprint
