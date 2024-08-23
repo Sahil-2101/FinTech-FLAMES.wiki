@@ -13,3 +13,4 @@ The primary goal of this project is to create an educational banking platform th
 * **Additional features:** PDF statements, transaction search, recurring payments, and a chatbot (maybe) for common queries.
 
 ## Project Sprint
+### Week 1 - Week 3
