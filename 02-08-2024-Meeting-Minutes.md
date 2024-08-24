@@ -38,5 +38,5 @@ The Kanban board provides a structured way to organise tasks for both long-term 
 
 # TODO:
 - Finalise the GitHub wiki
-- Kanban Board
+- Add tasks to the Kanban Board
 - Think of a VALID team name
