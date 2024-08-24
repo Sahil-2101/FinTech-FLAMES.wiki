@@ -36,7 +36,7 @@ The Kanban board provides a structured way to organise tasks for both long-term 
 - What do you like and dislike about the current website design?
 - What kind of a server are we getting access to?
 
-# TODO:
+# TODO
 - Finalise the GitHub wiki
 - Add tasks to the Kanban Board
 - Think of a VALID team name
