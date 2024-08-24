@@ -39,7 +39,7 @@
 ## 4. Established the Sprint Model for the project:
 - Sprint model created and added to wiki repository
 
-# TODO:
+# TODO
 - Labib is to establish connection with the client to clarify the specifics of the project.
 - Sahil is to facilitate the setting up of the Wiki page for the project
 - Skeletal code to be done (conceptually) for both the frontend and backend.
