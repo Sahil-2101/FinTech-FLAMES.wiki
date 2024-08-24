@@ -38,4 +38,8 @@
 ## _User story 10_: As a user, View/Search Transfer history:
           As a user, I want to be able to view and search through my transfer history, so that i can find my past transactions quickly and efficiently whenever needed.
 
-## _User story 11_: As an Admin, :
+## _User story 11_: As an Admin, delete accounts:
+          As an admin, I want to be able to delete other accounts, so that i am able to maintain only current customers and able to delete obsolete accounts.
+
+## _User story 12_: As an Admin, create other admins:
+          As an admin, I want to be able to create other admin accounts, so that i can give others admin privileges.
