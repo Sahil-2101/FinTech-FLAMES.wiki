@@ -1,24 +1,27 @@
-## Main Focus:
+# Main Focus:
 - Delegate Roles
 - Setting up of tools
 - Brainstorming of question to ask the client about specifications
-## Attendance:
+# Attendance:
 - Andre
 - Fischer
 - Mitchell
 - Labib
 - Sahil
-## Job Done:
-**1. Delegation of roles:**
+# Job Done:
+## Delegation of roles:
+### The delegation of roles helps give everyone a designated responsibility, so we are able to keep one another accountable throughout the process.
 - Group Leader: Fischer
 - Product Owner: Labib
 - Scrum Master: Sahil
 - Minutes Tracker: Andre
 - Quality Checker: Mitchell
 
-**2. Set-up of GitHub Wiki supervised by Labib**
+## 2. Set-up of GitHub Wiki supervised by Labib
+- The setting up of the GitHub Wiki is a pivotal point in the project, allowing us to document the progression of the project.
+- The Wiki will contain the various models for the web design, the group's meeting minutes, and the progress of the project over time.
 
-**3. Set-up of GitHub repository**
+3. Set-up of GitHub repository**
 
 **4. Set-up of Kanban Board**
 
@@ -31,7 +34,7 @@
 - What do you like and dislike about the current website design?
 - What kind of a server are we getting access to?
 
-## TODO:
+# TODO:
 - Finalise the GitHub wiki
 - Kanban Board
 - Think of a VALID team name
