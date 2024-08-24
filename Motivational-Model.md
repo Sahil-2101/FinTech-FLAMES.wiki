@@ -1,1 +1,1 @@
-![Motivational Model](https://github.com/user-attachments/assets/af3a308e-e7b9-4447-a4db-46a8f6fe2e33)
+![Motivational Model (1)](https://github.com/user-attachments/assets/0997790e-5e43-49c5-a942-1cff782fee84)
