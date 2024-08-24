@@ -9,8 +9,8 @@
 - Labib
 - Sahil
 # Job Done:
-## Delegation of roles:
-### The delegation of roles helps give everyone a designated responsibility, so we are able to keep one another accountable throughout the process.
+## 1. Delegation of roles:
+The delegation of roles helps give everyone a designated responsibility, so we are able to keep one another accountable throughout the process.
 - Group Leader: Fischer
 - Product Owner: Labib
 - Scrum Master: Sahil
@@ -21,11 +21,13 @@
 - The setting up of the GitHub Wiki is a pivotal point in the project, allowing us to document the progression of the project.
 - The Wiki will contain the various models for the web design, the group's meeting minutes, and the progress of the project over time.
 
-3. Set-up of GitHub repository**
+## 3. Set-up of GitHub repository
+The foundation of the web development version control. Through the use of GitHub repository, we will be able to ensure the coding process of the project is kept uniform throughout.
 
-**4. Set-up of Kanban Board**
+## 4. Set-up of Kanban Board
+The Kanban board provides a structured way to organise tasks for both long-term goals, and short-term sprint tasks. 
 
-**5. Questions to ask the client:**
+## 5. Questions to ask the client:
 - What framework to use? Can we have access to original code?
 - Dummy Database or Access to actual Database?
 - Must features to add?
