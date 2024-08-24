@@ -1,7 +1,10 @@
 # Main Focus:
-- Delegate Roles
-- Setting up of tools
-- Brainstorming of question to ask the client about specifications
+## 1. Delegate Roles
+An important part of any group project is understanding what is expected of each teammate.
+## 2. Setting up of tools
+Based on the lecture slides and the tutorial guide, we will be trying to set up the various tools that will be used for the project, including the Wiki page, Kanban Boards, and any other tools we may need to use.
+## 3. Brainstorming of question to ask the client about specifications
+Since there is a planned call with the client coming up the following week, we should come up with questions to ask the client.
 # Attendance:
 - Andre
 - Fischer
