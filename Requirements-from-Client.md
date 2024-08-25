@@ -1,4 +1,4 @@
-# 1 - User Account Management
+# 1 - User Account Management [HIGH PRIORITY]
 ### **1.1 Account Creation:**
 * Users should be able to create a personal account by providing basic details (name, - date of birth, address, etc.).
 * Upon account creation, each user will be assigned a unique BSB number and Account Number, which should be securely stored.
@@ -16,7 +16,7 @@
 * Personal Information (BSB, Account Number. etc)
 * Change password
 
-# 2 - Account Dashboard
+# 2 - Account Dashboard [HIGH PRIORITY]
 ### **2.1 Transactions:**
 * Users should be able to make and receive immediate payments between another user using BSB and Account Number
 * User should be able to schedule payments to another user
@@ -30,7 +30,7 @@
 ### **2.3 Help and Support:**
 The website should include easily accessible help options, including FAQ pages.
 
-# 3 - Stretch Goals
+# 3 - Stretch Goals [LOW PRIORITY]
 
 ### **3.1 Instruction Mode:**
 Users should be able to toggle an "Instruction Mode" that provides step-by-step on-screen guidance for common tasks such as depositing money, withdrawing funds, and making payments.
