@@ -3,10 +3,12 @@ Hi, my name is Fischer, I am a third year undergraduate student majoring in comp
 ### Contribution to the Project: 
 * Backend Development
 
-## Labib [idk last name plz fill out :(]
-[Short Description Placeholder]
+## Itmam Khan Labib
+I am currently in my last year of my Bachelor of Science degree majoring in Computing and Software Systems. My hobby is playing soccer. I have hands on experience with various programming languages, both frontend and backend and as well as working with robotic operating systems.
 ### Contribution to the Project:
-* [fill out with role]
+* Frontend Development
+* Product Owner
+
 
 ## Andre Chiang
 Hi, I am Andre. I am a third year student finishing my bachelor degree of science for a computing and software systems major. I have experience in a myriad of coding languages, but I do not think myself to be exceptionally good at any one particular programming language. I love the theory of computations and the inner logic of the various algorithms. I play video games in my spare time, but I do enjoy
