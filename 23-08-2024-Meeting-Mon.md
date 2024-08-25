@@ -17,9 +17,13 @@ It has been observed that certain minutes have been lost as small meetings betwe
 
 # Job Done:
 ## Finished the Domain Model by Mitchell and Andre
+Domain model created and uploaded to the Wiki.
 ## Finished the Architecture Model by Mitchell
+Architecture Model created and uploaded to the Wiki
 ## Started the User Story by Fischer and Sahill
+User stories created.
 ## Finished the Meeting Minutes page on wiki by Andre
+Lost meeting minutes recovered and uploaded.
 ## Finished the Frontend HTML prototype of the login page by Labib
 ## Discussed the coding convention and commit structure
 1. Key Decision: Frontend and Backend commits on different branches
