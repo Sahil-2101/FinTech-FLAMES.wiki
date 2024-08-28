@@ -13,6 +13,7 @@ Collates all the tasks and assign a due date for all of them to be completed.
 - Andre
 - Sahil
 - Labib
+- Fischer
 
 # Job Done
 ## 1. Finished the Timeline
