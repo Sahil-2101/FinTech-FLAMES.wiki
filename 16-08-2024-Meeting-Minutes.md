@@ -1,5 +1,6 @@
 # Main Focus:
 ## 1. Understanding the purpose of the website
+Helps us to clarify our goals and intentions
 ## 2. Clarity on additional functionality
 
 # Attendance:
@@ -10,7 +11,9 @@
 
 # Job Done:
 ## 1. Understood the purpose of the website
+The website should only be for teaching purposes.
 ## 2. Understood what additional functionalities need to be added.
+This helps us write down our goals for the prospect of the web application
 
 # TODO:
 - The website is for teaching purposes only, ie teaching student on how to bank
