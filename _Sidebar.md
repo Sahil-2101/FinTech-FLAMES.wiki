@@ -5,3 +5,4 @@
 - [16 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/16-08-2024-Meeting-Minutes)
 - [23 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/23-08-2024-Meeting-Minutes)
 - [25 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/25-08-2024-Meeting-Minutes)
+- [30 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/30-08-2024-Meeting-Minutes)
