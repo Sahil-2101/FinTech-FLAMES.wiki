@@ -1,1 +1,1 @@
-tbc
+The backend of the **Learn to Bank** project is designed to handle all server-side logic, database management, and API communication.
