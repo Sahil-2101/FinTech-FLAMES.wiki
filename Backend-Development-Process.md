@@ -11,33 +11,33 @@ Below, there is a detailed break down of the backend development process.
 ## Backend Architecture
     learn-to-bank/
     │
-    ├── controllers/         # Handles business logic
-│   ├── accountController.js
-│   ├── transactionController.js
-│   ├── billController.js
-│   ├── adminController.js
-│   └── chatbotController.js
-│
-├── models/              # Defines MongoDB schemas
-│   ├── user.js
-│   ├── transaction.js
-│   └── bill.js
-│
-├── routes/              # Defines API routes
-│   ├── accountRoutes.js
-│   ├── transactionRoutes.js
-│   ├── billRoutes.js
-│   ├── adminRoutes.js
-│   └── chatbotRoutes.js
-│
-├── utils/               # Contains utility functions (e.g., PDF generation, schedulers)
-│   ├── pdfGenerator.js
-│   ├── scheduler.js
-│   └── auth.js
-│
-├── config/              # Database configuration (optional)
-│   └── db.js
-│
-├── server.js            # Entry point for the application
-├── .env                 # Environment variables
-└── package.json         # Project dependencies
+    ├── controllers/         
+    │   ├── accountController.js
+    │   ├── transactionController.js
+    │   ├── billController.js
+    │   ├── adminController.js
+    │   └── chatbotController.js
+    │
+    ├── models/             
+    │   ├── user.js
+    │   ├── transaction.js
+    │   └── bill.js
+    │
+    ├── routes/             
+    │   ├── accountRoutes.js
+    │   ├── transactionRoutes.js
+    │   ├── billRoutes.js
+    │   ├── adminRoutes.js
+    │   └── chatbotRoutes.js
+    │
+    ├── utils/               
+    │   ├── pdfGenerator.js
+    │   ├── scheduler.js
+    │   └── auth.js
+    │
+    ├── config/              
+    │   └── db.js
+    │
+    ├── server.js            
+    ├── .env                 
+    └── package.json         
