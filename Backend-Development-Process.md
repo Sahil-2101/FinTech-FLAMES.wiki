@@ -9,9 +9,9 @@ Below, there is a detailed break down of the backend development process.
     4. Run the Development Server
 
 ## Backend Architecture
-learn-to-bank/
-│
-├── controllers/         # Handles business logic
+    learn-to-bank/
+    │
+    ├── controllers/         # Handles business logic
 │   ├── accountController.js
 │   ├── transactionController.js
 │   ├── billController.js
