@@ -3,3 +3,7 @@ The backend of the **Learn to Bank** project is designed to handle all server-si
 Below, there is a detailed break down of the backend development process.
 
 ## Project Setup
+    1. Clone the Repository
+    2. Install Dependencies
+    3. Environment Configurations
+    4. Run the Development Server
