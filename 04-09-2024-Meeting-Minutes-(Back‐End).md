@@ -21,6 +21,7 @@ Discussed a testing strategy to cover all functional scenarios, especially those
 Allocate additional time for testing and bug fixing, with a focus on 2FA and user authentication.
 ## 2. Discussions about how to test edge cases
 Prepare a checklist for testing various scenarios, especially edge cases.
+# Action Items:
 ## 1. Database Dev (Sahil):
 Continue testing for data integrity and security around 2FA and user management.
 ## 2. Controllers Dev (Mitchell):
