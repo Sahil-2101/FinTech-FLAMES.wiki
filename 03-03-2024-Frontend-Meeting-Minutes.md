@@ -1,4 +1,4 @@
-# Main Focus
+* # Main Focus
 ## 1) Work on the design of the home of the account page
 • Provide a rough sketch of the basic design of the home page, followed by the Figma design, listing the HEX values of the colors used for different sections. 
 • Take inspiration from various banking websites and the current 'Learn To Bank' website, aiming for a design that balances the simulation website and real banking platforms.
