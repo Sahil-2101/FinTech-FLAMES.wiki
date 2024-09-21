@@ -14,6 +14,12 @@
 - Consider whether the current design facilitates easy navigation for our target audience.
 - Initially, assess the user-friendliness of the design based on instinct.
 
+
+
+
+
+
+
 # Main Focus
 ## 1) Work on the design of the home of the account page
 * Provide a rough sketch of the basic design of the home page, followed by the Figma design, listing the HEX values of the colors used for different sections. 
