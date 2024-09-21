@@ -14,7 +14,7 @@
 # Job done
 * Successfully finished what was intended with a solid sketch on paper and the Figma design.
 * Wrote the basic structure of HTML code 
-• Assessed the user-friendliness of the design.
+* Assessed the user-friendliness of the design.
 # TODO
 • Talk with the backend team about how feasible the current structure of HTML is in terms of connecting with the backend.
 • Show the entire team of the design of the current Home page
