@@ -11,6 +11,8 @@
 
 # Discussion
 ## 1. Coding styles
+- Going forward, there needs to be a standardised coding style so that the overall frontend code look cleaner and polished
+- A cleaner code also makes it easier to find errors and troubleshoot issues
 
 # Decisions
 ## 1. CSS code.
