@@ -1,30 +1,34 @@
-# Main Focus
-## 1.Finish the frontend prototype HTML and CSS for the log-in and sign-up pages
-The HTML and CSS for the design should be finished by the end of this meeting. Any remaining time to be spent on the Homepage and the Account page.
-## 2. Finish the backend prototype server and database set-up
-Set up the databasing, controllers, and linkages.
-## 3. Fix the issues with the User Story portion of the Wiki
-Review the requirements for the User Story and re-edit the current model of the User Story.
-## 4. Fix issue with authentication failure of GitHub repository
-Certain members have had issues with their ability to commit to the GitHub repository, and as such this issue will be tackled this meeting.
+# Date
+25 - August - 2024
 
-# Attendance
-* Fischer
-* Mitchell
-* Andre
-* Sahill
-* Labib
+# Attendees
+- Fischer
+- Mitchell
+- Andre
+- Sahil
+- Labib
 
-# Jobs Done
-## Finished the Login and Signup page prototype design
-Completed the HTML and CSS for the login and signup pages. Started on the Homepage and account page design, HTML, and CSS.
-## Finished backend prototyping of logic
-Completion of databasing, and Mitchell to finish the controllers by next meeting.
-## Wiki issues resolved
-It was found that certain members had to be "re-invited" to the repository due to an unknown issue. However, all complications related to the matter has been cleared up.
-## User story finished
-After reevaluating the current User Story, Mitchell and Andre finished redesigned the User Story to better fit within the expected parameters of the subject.
+# Agenda
+## 1. Prepare questions to show the client for the upcoming zoom call
+- This is the first meeting with the client where some actual progress is expected. As such we need to ensure what we show is of good quality and something we can be proud to present as a first impression.
+## 2. Fix authentication issues with the GitHub repository
+- Some teammates are having authentication issues with accessing the repository. This is to be addressed this meeting.
+## 3. Begin the Figma and paper sketches of the Homepage and Account pages.
 
-#TODO
-* Finish the Homepage and Account page prototype HTML and CSS.
-* Prepare questions to ask the client at next tutorial zoom meeting.
+# Discussion
+## 1. Questions to ask client and progress presentation
+- Show the client the current progress of our website: Figma Diagrams, Current webpages made
+- Ask what she likes about the current progress, and what she dislikes
+- Ask if any new ideas she would like us to add in.
+
+# Decisions
+## 1. Resolve authentication issues
+- It was found that certain members had to be "re-invited" to the repository due to an unknown issue. As of today, all complications related to the matter has been cleared up.
+## 2. Homepage and Account page
+- A rough draft has been made for the Homepage and Account page, and both the front and backend teams are briefed on what features should be included in them.
+
+# Action Items
+## Homepage and Account page
+- Following the completion of the login and signup page, the next to be worked on is the Homepage and the Account pages.
+- Frontend team to finish the CSS and HTML (Andre and Labib)
+- Backend to finish the database and connectors in preparation for the Homepage and Account page (Fischer, Sahil, Mitchell)
