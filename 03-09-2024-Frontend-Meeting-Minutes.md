@@ -20,25 +20,11 @@
 ## 2) Pseudo-code of the HTML Structure
 - Discussed and wrote the basic HTML structure replicating the current design
 - Discussed whether the current design is user-friendly for the target audience
-
 # Decisions
 ## 1) Decided that the home page is user-friendly for now
 ## 2) The HTML structure renders properly
 # Action Items:
-- Talk with the backend team about how feasible the current structure of HTML is in terms of connecting with the backend.
-- Show the entire team of the design of the current Home page
-- Finish the complete design of the Home page with CSS properties.
-- Troubleshoot any rendering issues.
-
-
-
-
-# Job done
-* Successfully finished what was intended with a solid sketch on paper and the Figma design.
-* Wrote the basic structure of HTML code 
-* Assessed the user-friendliness of the design.
-# TODO
-• Talk with the backend team about how feasible the current structure of HTML is in terms of connecting with the backend.
-• Show the entire team of the design of the current Home page
-• Finish the complete design of the Home page with CSS properties.
-• Troubleshoot any rendering issues.
+## 1) Talk with the backend team about how feasible the current structure of HTML is in terms of connecting with the backend.
+## 2) Show the entire team of the design of the current Home page
+## 3) Finish the complete Home page design with CSS properties.
+## 4) Troubleshoot any rendering issues.
