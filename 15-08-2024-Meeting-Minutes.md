@@ -1,33 +1,32 @@
-# Main Focus
-This is a short meeting to finish the various overdue documents related to the wiki.
-## 1. Finish the project sprint
-The goal is to establish a short, weekly plan to build into the long-term goals.
-## 2. Finish the Project Overview
-Finalise the short project description, as well as the overview of the plan of progression of the project.
-## 3. Finish the Team Introduction
-To get each groupmate to provide a short description of themselves to be put into the wiki.
-## 4. Discuss the Project Timeline
-Collates all the tasks and assign a due date for all of them to be completed.
+# Date
+15 - August - 2024
 
-# Attendance
+# Attendees
 - Andre
 - Sahil
-- Labib
 - Fischer
+- Labib
 
-# Job Done
-## 1. Finished the Timeline
-A rough plan for the timeline has been made out, with a planned meeting at each checkpoint
-## 2. Finished the Sprint goals
-Set the due dates for the individual Sprint goals, placed them into the Kanban Board
-## 3. Finished Team Introduction
-Set up the Team Introduction page of the Wiki, pictures of each individual teammate to be added later.
-## 4. Finished the Project Overview
-Finished the description of the project, and the plan on how we intend to finish it.
+# Agenda
+## 1. Finish up all outstanding Wiki documents
 
-# TODO
-- Discuss the coding etiquette.
-- Prepare for the upcoming call with the client, and enquire with the client about the project overview and further clarifications on the project specifications.
+# Discussion
+## 1. Questions to ask the Client for the upcoming Client call.
 
+# Decisions
+## 1. Questions for the Client Zoom call.
+- What would you suggest is most important features?
+- Any additional functionality you are most interested in seeing happen?
+- Are we able to take creative liberties with the slogan and the colour scheme of the website?
 
+# Work Done
+## 1. Cleared up outstanding documents for Wiki page
+- A rough plan for the timeline has been made out, with a planned meeting at each checkpoint
+- Set the due dates for the individual Sprint goals, placed them into the Kanban Board
+- Set up the Team Introduction page of the Wiki, pictures of each individual teammate to be added later.
+- Finished the description of the project, and the plan on how we intend to finish it.
 
+# Action Items
+- Finish up the Team Introduction page (Andre)
+- Finish the various models for the Wiki page (Mitchell)
+- Work on the User story (Labib and Sahil)
