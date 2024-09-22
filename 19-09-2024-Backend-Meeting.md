@@ -1,5 +1,6 @@
 # Main Focus
 ## 1) Peer Programing Session
+## 2) Discussed what we needed from frontend team
 
 # Attendance
 * Mitchell
