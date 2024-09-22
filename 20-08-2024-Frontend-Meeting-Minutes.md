@@ -20,3 +20,4 @@
 
 # Action Items
 ## 1. Begin the pencil sketches for the next few pages.
+- The next few pages includes the frontpage, the homepage, and the transfer pages.
