@@ -12,3 +12,4 @@
 - [03 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/03-09-2024-Frontend-Meeting-Minutes)
 - [05 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/05-09-2024-Frontend-Meeting-Minutes)
 - [10 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/10-09-2024-Frontend-Meeting-Minutes)
+- [12 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/12-09-2024-Frontend-Meeting-Minutes)
