@@ -10,3 +10,4 @@ Job Done
 Sahil will continue working on password reset and 2FA
 Mitchell will continue working on connections between front and back end that he has implemented
 Fischer will help Mitchell out via peer programing
+
