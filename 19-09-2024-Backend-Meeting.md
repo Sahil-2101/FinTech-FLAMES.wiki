@@ -1,6 +1,8 @@
 # Main Focus
 ## 1) Peer Programing Session
 ## 2) Discussed what we needed from frontend team
+* where formData parameters are taken from in the HTML code
+* which parts of the code are okay to change
 
 # Attendance
 * Mitchell
