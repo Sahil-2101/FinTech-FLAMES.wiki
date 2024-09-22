@@ -1,15 +1,20 @@
-# Main Focus
-## 1) Establish expectations
-Before we start any sort of coding, we need to come to agreement on coding conventions, and work ethics
-## 2) Begin theory-crafting and designing the Login and Signup pages
+# Date
+20 - August - 2024
 
-## Attendance
-* Labib
-* Andre
+# Attendees
+- Labib
+- Andre
 
-# Jobs Done
-## 1) Login and Signup pages have been sketched out and the figma design to be completed before the next meeting.
+# Agenda
+## 1. Complete the Figma diagrams for the Login and Signup pages
+## 2. Establish frontend coding conventions
 
-# TODO
-* Figma design for the Login and Signup to be finished by next meeting
-* Have pencil sketches for the next set of pages to be determined.
+# Discussion
+## 1. Coding styles
+
+# Decisions
+## 1. CSS code.
+- CSS code are to be separate from App.css, and in a separate CSS file.
+
+# Action Items
+## 1. Begin the pencil sketches for the next few pages.
