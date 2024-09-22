@@ -3,7 +3,7 @@
 # Attendees:
 - Labib
 - Andre
-#Agenda:
+# Agenda:
 ## 1) Design of the Transfer page
 - Create a hand sketch of the design of the transfer page and, finally, the Figma design
 ## 2) Pseudocode for the basic HTML structure
