@@ -6,8 +6,8 @@
 - Sahil
 
 # Sprint Agenda
-## 1. Previous and Outstanding Priorities
-## 2. Upcoming Priorities
+1. Previous and Outstanding Priorities
+2. Upcoming Priorities
 
 # Previous and Outstanding Priorities 
 - Since this is the first Sprint meeting, there are no prior or overdue priorities.
