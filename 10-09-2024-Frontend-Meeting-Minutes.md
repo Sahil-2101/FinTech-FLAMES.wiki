@@ -1,22 +1,31 @@
-# Main Focus
-## 1) Decide on whether the login page should be merged with the homepage.
-Upon further inspection of other bank sites and their page layouts, we will discuss the potential of having the homepage be the log in page.
-## 2) Continue development of the Transfer Page
-## 3) Work on the "forgot password" and "reset password" pages.
+# Date
+10 - September - 2024
 
-# Attendance
-* Labib
-* Andre
+# Attendees
+- Labib
+- Andre
 
-# Job Done
-## 1) Discussed the potential homepages changes.
-Upon further discussion, we decided to merge the login page with the homepage, such that customers are able to login upon entering the homepage.
-## 2) Made changes based on discussion.
-The login system was successfully migrated over to the homepage, with the design changed to accommodate the change.
-## 3) Finished the "forgot password" and "reset password" pages.
-Finished the HTML and CSS for the pages, with the proper buttons and links in place, awaiting backend to bring the logic together.
-## 4) Transfer page progress.
-Transfer page is our most ambitious frontend project thus far, but progress has been made in the implementation of the basic transfer tab. The PayID, International, and BPay tabs to be continued to be worked on.
+# Agenda
+## 1. Discuss login page and homepage situation.
+- Having an extra page just solely for login seems redundant, as such the frontend team will discuss whether they should be kept a separate page or merged into the homepage.
+## 2. Continue development of Transfer page.
+## 3. Continue development of Password management pages.
 
-# TODO
-* Continue working on the Transfer page.
+# Discussion
+## 1. Login page and Homepage.
+- Most banks have their login options right out the front on the homepage, there is no need to click on a separate login button to bring the user there.
+- Having both merged will also allow lesser code that could go wrong.
+- Since there is only one pathway to the login page, which is via the homepage, there is no need for a separate page.
+
+# Decisions
+## 1. Login page merge.
+- The login page will be incorporated into the homepage, and the homepage will have to be redesigned to accommodate this change.
+## 2. Transfer page additions.
+- Along side the PayID function, there is also an added feature to transfer between the user's own savings account and transaction accounts.
+- The user is also able to pay in a BPay-style format to simulate actual BPay payments.
+
+# Action Items
+## 1. Add login fields to homepage (Andre).
+## 2. Finish development of Transfer page (Labib).
+## 3. Finish password management pages (Andre).
+## 4. Start on the designing of Profile and Account history pages
