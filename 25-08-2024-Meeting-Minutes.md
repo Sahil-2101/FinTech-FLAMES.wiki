@@ -20,6 +20,8 @@
 - Show the client the current progress of our website: Figma Diagrams, Current webpages made
 - Ask what she likes about the current progress, and what she dislikes
 - Ask if any new ideas she would like us to add in.
+- Would the client like to have a "forgot password" function which would involve asking the user for their emails.
+- Would the client like to have "PayID" as a transfer option?
 
 # Decisions
 ## 1. Resolve authentication issues
