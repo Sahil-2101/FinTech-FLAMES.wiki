@@ -1,6 +1,8 @@
 # Meeting Minutes
 ### SPRINT MEETINGS
 - [Sprint Review 1](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Review-1)
+- [Sprint Meeting Week 2](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-2)
+- [Sprint Meeting Week 3](
 ### AUGUST MEETINGS
 - [02 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/02-08-2024-Meeting-Minutes)
 - [07 08 2024 Backend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/07-08-2024-Backend-Meeting-Minutes)
