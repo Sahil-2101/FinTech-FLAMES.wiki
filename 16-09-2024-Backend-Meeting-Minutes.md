@@ -1,6 +1,6 @@
 # Date
 16-September-2024
-# Attendance
+# Attendees
 * Mitchell
 * Fischer
 # Agenda
