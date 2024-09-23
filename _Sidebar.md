@@ -8,7 +8,7 @@
 - [23 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/23-08-2024-Meeting-Minutes)
 - [25 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/25-08-2024-Meeting-Minutes)
 - [27 08 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/27-08-2024-Frontend-Meeting-Minutes)
-- [30 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/30-08-2024-Meeting-Minutes)
+- [30 08 2024 Client Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/30-08-2024-Client-Meeting-Minutes)
 - [03 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/03-09-2024-Frontend-Meeting-Minutes)
 - [05 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/05-09-2024-Frontend-Meeting-Minutes)
 - [10 09 2024 Frontend Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/10-09-2024-Frontend-Meeting-Minutes)
