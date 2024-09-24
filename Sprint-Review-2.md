@@ -20,7 +20,7 @@
 
 ## Week 5
 1. Add the display of transaction history for the accounts
-2. Add modifications base on Client meeting
+2. Add modifications base on client meeting
 
 ## Week 6
 1. Review feedback on the progress report submission and make changes accordingly
