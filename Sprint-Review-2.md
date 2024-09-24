@@ -10,8 +10,8 @@
 2. Upcoming priorities
 
 # Previous and Outstanding priorities
-## 1. Most of the basic functionalities for a website [Completed]
-## 2. Sketches and Figma for the Transfer page [Outstanding]
+1. Most of the basic functionalities for a website [Completed]
+2. Sketches and Figma for the Transfer page [Outstanding]
 
 # Upcoming Priorities
 ## Week 4
