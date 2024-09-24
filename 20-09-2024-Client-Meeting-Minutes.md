@@ -22,6 +22,9 @@
 ### 2. Would you be interested in having a very primitive chatbot on the website?
 - Due to the long learning time of actual chatbots and the cost, only a simple answer and response chatbot can be worked on.
 - Client will be interested in seeing it implemented, even if it is only able to answer simple question.
+### 3. Implementation of an "Instructions Mode" for the website.
+- Users will be able to toggle an "Instructions Mode" in the settings.
+- This mode will provide step by step instructions on the side of the website to guide the user how they would perform certain actions on an actual banking website.
 
 # Decisions
 ## 1. Savings Interest rates
@@ -29,8 +32,12 @@
 ## 2. ChatBot
 - A simple chatbot from a free API will be implemented.
 - If the client is interested in investing in a proper chatbot, it can be discussed after the project semester ends.
+## Instructions mode
+- Frontend will make a global variable that will be toggled in the settings page.
+- While toggled, small text boxes will appear where the instructions will appear.
 
 # Action Items
 - Implement the interest rate to savings account (Fischer)
 - Develop a basic AI chatbot (Sahil)
+- Draft sketches of the instructions mode implementations (Andre)
 - Ensure all documents are ready for Progress Report 2 (Andre, Labib, and Mitchell)
