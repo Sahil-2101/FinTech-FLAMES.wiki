@@ -1,12 +1,12 @@
 # Meeting Minutes
 ### SPRINT MEETINGS
 - [Sprint Review 1](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Review-1)
-- [Sprint Meeting Week 4](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-2)
-- [Sprint Meeting Week 5](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-3)
+- [Sprint Meeting Week 4](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-4)
+- [Sprint Meeting Week 5](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-5)
 - [Sprint Review 2](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Review-2)
-- [Sprint Meeting Week 6](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-4)
-- [Sprint Meeting Week 7](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-5)
-- [Sprint Meeting Week 8](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-6)
+- [Sprint Meeting Week 6](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-6)
+- [Sprint Meeting Week 7](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-7)
+- [Sprint Meeting Week 8](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-8)
 - [Sprint Review 3](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Review-3)
 ### AUGUST MEETINGS
 - [02 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/02-08-2024-Meeting-Minutes)
