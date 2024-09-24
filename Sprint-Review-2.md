@@ -29,4 +29,4 @@
 ## Week 8
 1. Review feedback on the progress report submission and make changes accordingly
 2. Refine the CSS to ensure cross-browser compatibility
-3. Continue the transfer functionality in Backend
+3. Continue doing the transfer functionality in Backend
