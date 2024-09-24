@@ -13,9 +13,8 @@
 2. Upcoming Priorities
 
 # Previous and Outstanding Priorities
-## 1. Wiki documents [Completed]
-- All documents completed and quality checked
-## 2. Basic Routing and base schema for database [Completed]
+1. Wiki documents: All documents completed and quality checked [Completed]
+2. Basic Routing and base schema for database [Completed]
 
 # Upcoming Priorities
 1. Login and Sign up pages Figma diagram
