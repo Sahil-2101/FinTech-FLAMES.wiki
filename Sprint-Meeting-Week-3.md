@@ -14,6 +14,7 @@
 
 # Previous and Outstanding priorities
 1. All teammates to understand the MERN stack framework for the project [Completed]
+2. All teammates set up the projec environment on their local machine and get access to the Github repo [Completed]
 
 # Upcoming priorities
 1. Set up the Wiki page, and prepare all relevant documents.
