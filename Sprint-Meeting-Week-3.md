@@ -16,4 +16,8 @@
 1. All teammates to understand the MERN stack framework for the project [Completed]
 
 # Upcoming priorities
-1. Set up the Wiki page, and prepare all relevant documents
+1. Set up the Wiki page, and prepare all relevant documents.
+2. Set up GitHub actions or pipelines for continuous integration.
+3. Create basic routing for the backend.
+4. Establish guidelines for documentation standards.
+5. Ensure a base schema is set up in the database for User and Accounts.
