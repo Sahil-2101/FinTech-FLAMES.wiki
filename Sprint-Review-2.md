@@ -14,14 +14,14 @@
 2. Sketches and Figma for the Transfer page [Outstanding]
 
 # Upcoming Priorities
-## Week 4
+## Week 6
 1. Client meeting
 2. First progress report submission
 
-## Week 5
+## Week 7
 1. Add the display of transaction history for the accounts
 2. Add modifications base on client meeting
 
-## Week 6
+## Week 8
 1. Review feedback on the progress report submission and make changes accordingly
 2. 
