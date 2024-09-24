@@ -26,3 +26,4 @@
 4. Fix issues with the Navbar
 5. Prepare for deployment to a staging environment
 6. Begin creating automated tests for key functionalities
+7. Connect Frontend with Backend
