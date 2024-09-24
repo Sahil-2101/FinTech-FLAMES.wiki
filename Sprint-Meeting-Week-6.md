@@ -18,4 +18,7 @@
 3. Discuss potentially merging login into the homepage.
 
 # Upcoming priorities
-1. 
+1. Add features and components to the account profile page
+2. Sketches and Figma for the setting page
+3. Begin the HTML and CSS for the setting page
+4. Fix issues with the Navbar
