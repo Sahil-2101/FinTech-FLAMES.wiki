@@ -17,7 +17,7 @@
 5. Successfully connected the backend and frontend [Completed]
 
 # Upcoming Priorities
-## Week 7
+## Week 9
 1. Client Meeting
 2. Ensure a fully working website is up
 3. Deployment and Testing
@@ -26,10 +26,13 @@
 1. Progress Report 2
 2. Add modifications base on client preference
 
-## Week 8
+## Week 10
 
 
-## Week 9
+## Week 11
+
+
+## Week 12
 
 
 
