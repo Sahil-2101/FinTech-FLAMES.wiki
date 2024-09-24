@@ -18,7 +18,13 @@
 
 # Upcoming Priorities
 ## Week 7
+1. Client Meeting
+2. Ensure a fully working website is up
+3. Deployment and Testing
 
+## Mid Semester Week
+1. Progress Report 2
+2. Add modifications base on client preference
 
 ## Week 8
 
@@ -26,5 +32,4 @@
 ## Week 9
 
 
-## Mid Semester Week
 
