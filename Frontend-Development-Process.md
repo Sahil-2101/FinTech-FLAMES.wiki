@@ -7,15 +7,26 @@
 
 ## Concrete Sketch ideas
 ## Homepage
+![HomePage](https://github.com/user-attachments/assets/9f06c9d7-e6fd-4ee7-8916-c31e9dadec15)
 
-## Home
-## Initial Idea
-## Final Design
+## Home Initial Idea
+![Home(Initial)](https://github.com/user-attachments/assets/5e7f7cc5-ba9b-4a98-88a8-2913a02109bd)
+## Home Final Idea
+![Home(final)](https://github.com/user-attachments/assets/af3ea3f6-4c45-4047-a922-4ad67da9620a)
 ## View Accounts Page
+![ViewAccounts](https://github.com/user-attachments/assets/a2237d49-e34c-4033-b3ce-33c7c60bd609)
+
 ## Transfer Page
+![TransferPage(PayOrTransfer)](https://github.com/user-attachments/assets/413e6108-cb24-4e98-acd0-ca957d90c18c)
+
 ## Contacts Page (Stretch Goal)
+![ContactsPage](https://github.com/user-attachments/assets/a7229039-02bc-45ce-a423-1bcbe7262b79)
+
 ## Forget and Reset Password Page
+![ForgetResetPass](https://github.com/user-attachments/assets/8a166e3e-2a22-48a7-ad75-7a60d2b44f03)
+
 ## Settings and Edit profile page
+![SettingsEdit](https://github.com/user-attachments/assets/15adabf9-5e8f-4fc2-9c6c-cfe3d8b099e4)
 
 
 ## Prototype design on Figma
