@@ -1,5 +1,5 @@
 # Date
-05 - October - 2024
+09 - October - 2024
 
 # Attendees
 - Andre
