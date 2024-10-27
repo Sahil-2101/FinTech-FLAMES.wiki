@@ -41,4 +41,9 @@
 1. Review the project as a whole
 2. Prepare final reports for submission
 
-
+# Work Allocation
+- Fischer 5pts
+- Labib 7pts
+- Sahil 5pts
+- Mitchell 7pts
+- Andre 7pts
