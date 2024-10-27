@@ -32,8 +32,8 @@
 3. Continue doing the transfer functionality in Backend
 
 # Work Allocation
-- Fischer 5pts
-- Labib 5pts
-- Sahil 4pts
-- Mitchell 6pts
-- Andre 5pts
+- Fischer 6pts
+- Labib 8pts
+- Sahil 6pts
+- Mitchell 10pts
+- Andre 8pts
