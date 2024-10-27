@@ -39,6 +39,7 @@
 - Whether she would like to use the website by herself (sending the link)
 ## 4. Work on the deployment of the issue of the website
 - The website does not render the details of the user on the deployed server, this could be a browser-specific issue.
-# Fix the deployment issue
+# Action-Items
+## 1. Fix the deployment issue
 - Ensure the deployment issue is solved as soon as possible (Labib)
 
