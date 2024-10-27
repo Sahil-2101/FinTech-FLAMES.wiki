@@ -1,5 +1,5 @@
 # Sprint Date
-16 - September - 2024 to 22 - September - 2024
+23 - September - 2024 to 29 - September - 2024
 
 # Attendees
 - Andre
