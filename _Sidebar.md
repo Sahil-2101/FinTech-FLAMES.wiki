@@ -36,7 +36,7 @@
 - [Sprint Meeting Week 10](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-10)
 - [Sprint Meeting Week 11](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-11)
 - [Sprint Meeting Week 12](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-12)
-- [Sprint Retrospective 2](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Retrospective-3)
+- [Sprint Retrospective 3](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Retrospective-3)
 - [Sprint Planning 4](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Planning-4)
 ### AUGUST MEETINGS
 - [02 08 2024 Meeting Minutes](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/02-08-2024-Meeting-Minutes)
