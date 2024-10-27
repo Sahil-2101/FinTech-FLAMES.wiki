@@ -30,3 +30,10 @@
 1. Review feedback on the progress report submission and make changes accordingly
 2. Refine the CSS to ensure cross-browser compatibility
 3. Continue doing the transfer functionality in Backend
+
+# Work Allocation
+- Fischer 5pts
+- Labib 5pts
+- Sahil 4pts
+- Mitchell 6pts
+- Andre 5pts
