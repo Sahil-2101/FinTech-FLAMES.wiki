@@ -16,7 +16,8 @@
 - [Front-end Development Process](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Frontend-Development-Process)
 ### Back-end Design
 - [Back-end Development Process](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Backend-Development-Process)
-
+### Deployment
+- [Deployment](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Deployment)
 # Meeting Minutes
 ### SPRINT MEETINGS
 - [Sprint Planning 1](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Planning-1)
