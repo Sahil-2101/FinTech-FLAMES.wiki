@@ -21,8 +21,8 @@
 10. Monitor the production deployment for any issues [Completed]
 
 # Work Allocation
-- Fischer 5pts
+- Fischer 4pts
 - Labib 5pts
-- Sahil 5pts
-- Mitchell 5pts
-- Andre 5pts
+- Sahil 4pts
+- Mitchell 6pts
+- Andre 6pts
