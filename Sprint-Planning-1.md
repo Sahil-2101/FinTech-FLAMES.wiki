@@ -28,3 +28,10 @@
 - Start on the Figma diagrams for the Login and Signup pages.
 - Begin the sketches for the Homepage, Account Page, and the Transfer Page.
 - Backend team to start working on routing, controllers and models.
+
+# Work Allocation
+- Fischer 5pts
+- Labib 5pts
+- Sahil 5pts
+- Mitchell 5pts
+- Andre 5pts
