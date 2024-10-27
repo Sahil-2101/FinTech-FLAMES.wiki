@@ -9,7 +9,7 @@
 - [Sprint Meeting Week 7](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-7)
 - [Sprint Meeting Week 8](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-8)
 - [Sprint Review 3](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Review-3)
-- [Sprint Meeting Week Midsem Break](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-Midsem-Break)
+- [Sprint Meeting Midsem Break](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Midsem-Break)
 - [Sprint Meeting Week 9](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-9)
 - [Sprint Meeting Week 10](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-10)
 - [Sprint Meeting Week 11](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Meeting-Week-11)
