@@ -20,3 +20,5 @@
 * We should have prepared integration tests for both frontend-backend connections
 * We should have added more unit tests
 * The transaction history feature could have been improved by having different sections based on months.
+# Review
+The client is satisfied with the current design of the website so far. Overall satisfied with the Sprint and the product
