@@ -1,3 +1,22 @@
+# Home
+- [Home Page](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki)
+- [Team Introduction](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Team-Introduction)
+- [Sprint Overview](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Project-Sprint)
+
+# Artefacts
+### Requirements
+- [Client Specified](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Requirements-from-Client)
+- [Non-Functional](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Non%E2%80%90Functional-Requirements)
+- [User Stories](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/User-Story)
+### Architecture Design
+- [System Architecture Design Model](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Architectural-Design)
+- [Domain Model](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Domain-Model-Design)
+- [Motivational Model](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Motivational-Model)
+### Front-end Design
+- [Front-end Development Process](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Frontend-Development-Process)
+### Back-end Design
+- [Back-end Development Process](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Backend-Development-Process)
+
 # Meeting Minutes
 ### SPRINT MEETINGS
 - [Sprint Planning 1](https://github.com/SahilUnimelb/FinTech-FLAMES/wiki/Sprint-Planning-1)
